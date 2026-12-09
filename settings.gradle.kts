@@ -4,7 +4,7 @@ plugins {
 }
 
 gradleEnterprise {
-    server = "https://ge.micronaut.io"
+    server = "https://develocity.micronaut.io"
     buildScan {
         publishAlways()
         this.javaClass.getMethod("publishIfAuthenticated").invoke(this)
